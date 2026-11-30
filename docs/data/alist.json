@@ -1,13 +1,34 @@
 {
- "date": "2026-11-27",
- "rows": [],
+ "date": "2026-11-30",
+ "rows": [
+  {
+   "t": "TBBB",
+   "src": "RS setups",
+   "mkt": "SPY",
+   "go": false,
+   "rs": 96,
+   "price": 66.93,
+   "pivot": 70.26,
+   "adr": 3.3
+  },
+  {
+   "t": "TGTX",
+   "src": "RS setups",
+   "mkt": "SPY",
+   "go": false,
+   "rs": 95,
+   "price": 68.89,
+   "pivot": 71.24,
+   "adr": 6.1
+  }
+ ],
  "mkt_wmacd": {
   "QQQ": false,
   "SPY": false
  },
  "exposure": {
   "pct": 0,
-  "why": "0/2 index W-MACD green, 2/7 gauges risk-on, breadth 48%",
+  "why": "0/2 index W-MACD green, 3/7 gauges risk-on, breadth 46%",
   "note": "cash \u2014 no new longs"
  }
 }

@@ -1,35 +1,36 @@
 {
- "date": "2026-11-27",
+ "date": "2026-11-30",
  "regime": "Defensive Rotation",
  "setups": [
   "AMPH",
-  "FERG",
-  "LIVN",
-  "MDLN",
-  "MHK",
-  "SIBN"
+  "LION",
+  "TBBB",
+  "TGTX"
  ],
  "turners": [
-  "IPAY",
+  "XLC",
+  "XLI",
   "XLB",
-  "SHLD",
-  "XLRE",
-  "XLC"
+  "UFO",
+  "IYT"
  ],
  "prev": {
-  "date": "2026-11-25",
+  "date": "2026-11-27",
   "regime": "Defensive Rotation",
   "setups": [
-   "BMI",
-   "KNSA",
+   "AMPH",
+   "FERG",
    "LIVN",
+   "MDLN",
    "MHK",
-   "SIBN",
-   "SKY",
-   "SN"
+   "SIBN"
   ],
   "turners": [
-   "IBB"
+   "IPAY",
+   "XLB",
+   "SHLD",
+   "XLRE",
+   "XLC"
   ]
  }
 }

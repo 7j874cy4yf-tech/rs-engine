@@ -308,3 +308,7 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-11-27,HAWK,Weekly scan,18.21,68.0,Software & Cloud,False,--000-0,Defensive Rotation
 2026-11-27,CAKE,Weekly scan,111.2,59.0,Consumer Discretionary,False,1111010,Defensive Rotation
 2026-11-27,PANW,Weekly scan,366.76,47.0,Cybersecurity,False,0010010,Defensive Rotation
+2026-11-30,TBBB,RS setup,66.93,96.0,Consumer Staples,True,10111-0,Defensive Rotation
+2026-11-30,LION,RS setup,14.39,96.0,Consumer Discretionary,True,1011110,Defensive Rotation
+2026-11-30,TGTX,RS setup,68.89,95.0,Biotech,True,1011110,Defensive Rotation
+2026-11-30,ECO,Weekly scan,83.38,64.0,Consumer Discretionary,True,10100-0,Defensive Rotation
