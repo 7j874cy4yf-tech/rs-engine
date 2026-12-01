@@ -1,4 +1,4 @@
-###Pre-market 30 Nov: earnings or RS 70+
-AEHL,MIRM,BNAI,RDWR,PTLO
-###Pre-market 30 Nov: other gappers
-SMMT,LIND,LINE,SHAZ,ARQQ
+###Pre-market 01 Dec: earnings or RS 70+
+RETO
+###Pre-market 01 Dec: other gappers
+CBRS,VICR,DRUG,INFQ,ABTC,AEHR
