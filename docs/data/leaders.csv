@@ -1,61 +1,61 @@
 ticker,name,theme,rs_rating,rs_chg_1w,rs_win_1m,rs_score,price,chg_1w,chg_1m,chg_3m,off_high,adr,dollar_vol,rvol,atr_ext,pivot_dist,tightness,vol_dryup,setup,earnings,trend_template,near_high,extended,new,industry
-SLGL,Sol-Gel Technologies Ltd.,Biotech,99,56,45.0,191.6,193.84,251.35,182.32,180.52,0.0,9.45,27665927.76,63.43,8.74,-0.59,7.88,3.34,False,,False,True,True,True,Biotechnology: Pharmaceutical Preparations
-TLS,Telos Corporation,Cybersecurity,99,1,50.0,61.84,8.76,20.66,51.56,81.74,0.0,8.42,10352432.11,1.74,6.15,-2.07,3.04,1.21,False,,True,True,True,True,EDP Services
-FOSL,Fossil Group Inc.,Consumer Discretionary,99,7,60.0,59.39,9.25,28.29,35.04,86.12,-7.22,8.01,13296440.96,1.32,3.16,-12.32,3.01,1.07,False,,True,True,False,True,Consumer Specialties
-VRDN,Viridian Therapeutics Inc.,Biotech,99,3,75.0,52.57,37.52,25.23,51.29,62.0,-3.35,6.52,101583099.24,1.76,6.77,-6.2,4.39,1.05,False,,False,True,True,True,Biotechnology: Pharmaceutical Preparations
-REPL,Replimune Group Inc.,Biotech,99,7,60.0,47.38,24.32,27.53,39.85,58.95,0.0,6.83,61615978.99,1.63,5.82,-0.61,3.48,0.82,False,,True,True,True,True,Biotechnology: Biological Products (No Diagnostic Substances)
-KYMR,Kymera Therapeutics Inc.,Biotech,99,26,35.0,44.53,173.0,50.03,41.11,45.61,-1.44,6.81,293953644.95,2.49,4.59,-3.89,5.57,2.15,False,,True,True,True,True,Biotechnology: Biological Products (No Diagnostic Substances)
-INSM,Insmed Incorporated,Biotech,99,1,60.0,41.42,170.55,20.68,52.84,40.0,-19.33,4.78,1482539383.85,1.74,8.54,-0.14,6.48,2.73,False,,False,False,True,True,Biotechnology: Pharmaceutical Preparations
-TGLS,Tecnoglass Holdings Inc.,Consumer Discretionary,99,2,70.0,39.58,56.13,17.62,46.02,42.0,-5.43,5.49,40142684.71,11.65,6.04,-6.06,4.87,2.13,False,,False,True,True,True,Electronic Components
-KOD,Kodiak Sciences Inc,Biotech,98,8,60.0,117.62,118.26,21.7,17.79,216.63,0.0,6.91,85559874.4,0.42,3.8,-0.17,2.92,0.38,False,,True,True,False,True,Biotechnology: Biological Products (No Diagnostic Substances)
-AEHL,Antelope Enterprise Holdings Limited Class A,Consumer Discretionary,98,10,40.0,87.44,13.0,93.16,67.1,100.31,-95.82,28.89,35282944.41,7.52,1.24,-48.86,5.02,1.06,False,,False,False,False,True,Telecommunications Equipment
-XERS,Xeris Biopharma Holdings Inc.,Pharma,98,-1,70.0,80.58,17.96,5.83,67.07,112.8,0.0,4.97,57453898.03,0.92,8.0,-0.77,1.92,0.82,False,,True,True,True,False,Biotechnology: Pharmaceutical Preparations
-SMMT,Summit Therapeutics Inc.,Biotech,98,60,45.0,49.62,20.41,105.13,25.99,49.85,-22.63,10.18,151498408.11,9.4,2.97,-0.92,5.15,1.93,False,,False,False,False,True,Biotechnology: Pharmaceutical Preparations
-VCEL,Vericel Corporation,Biotech,98,0,60.0,42.05,61.05,6.14,42.27,53.01,-0.52,4.46,54556092.68,1.05,6.57,-1.99,2.05,0.97,False,,True,True,True,True,Biotechnology: Biological Products (No Diagnostic Substances)
-XNCR,Xencor Inc.,Biotech,98,9,55.0,39.08,39.98,20.2,36.87,46.63,0.0,5.88,50994294.02,0.86,5.08,-1.53,2.96,0.89,False,,True,True,True,True,Biotechnology: Pharmaceutical Preparations
-IBTA,Ibotta Inc.,Consumer Discretionary,98,3,50.0,35.41,58.1,8.96,17.61,56.14,-7.82,6.15,33645348.67,1.16,3.06,-12.49,1.72,0.97,False,,True,True,False,True,Advertising
-OSPN,OneSpan Inc.,Cybersecurity,98,0,45.0,31.35,24.02,9.58,19.9,46.25,-5.85,4.8,16425695.16,0.69,3.43,-6.65,2.48,0.77,False,,True,True,False,True,EDP Services
-ROIV,Roivant Sciences Ltd. Common Shares,Biotech,98,11,65.0,23.03,44.57,15.3,18.79,28.67,0.0,4.09,321205014.18,1.66,4.56,-0.2,4.0,0.96,False,,True,True,True,True,Biotechnology: Pharmaceutical Preparations
-FLYW,Flywire Corporation Voting,Consumer Discretionary,98,9,65.0,20.89,23.38,11.71,21.2,23.77,-1.52,4.7,59639415.16,1.49,3.99,-2.75,3.02,1.34,False,,True,True,False,True,Business Services
-BBIO,BridgeBio Pharma Inc.,Biotech,98,19,60.0,19.68,89.11,17.2,25.99,16.35,-2.21,4.15,220180449.83,1.17,5.12,-3.4,4.73,0.9,False,,False,True,True,True,Biotechnology: Pharmaceutical Preparations
-TNL,Travel   Leisure Co. Common  Stock,Consumer Discretionary,98,5,70.0,18.64,83.83,8.32,17.26,23.05,-0.37,3.09,67684531.41,1.28,5.87,-1.38,3.06,0.97,False,,False,True,True,True,Hotels/Resorts
-BRBR,BellRing Brands Inc.,Consumer Staples,97,-2,70.0,52.3,15.99,9.75,76.49,48.47,-51.98,7.16,64341224.71,1.08,6.76,-1.72,5.21,1.47,False,,False,False,True,False,Packaged Foods
-RSKD,Riskified Ltd. Class A,Consumer Discretionary,97,0,70.0,40.82,10.5,10.99,16.8,66.93,0.0,5.62,24767494.41,1.57,3.27,-5.66,3.0,1.04,False,,True,True,False,True,Business Services
-IRWD,Ironwood Pharmaceuticals Inc.,Biotech,97,3,85.0,32.31,5.38,14.47,48.62,26.59,-0.19,5.93,15171604.46,1.71,5.04,-1.28,2.79,1.29,False,,False,True,True,True,Biotechnology: Pharmaceutical Preparations
-STOK,Stoke Therapeutics Inc.,Biotech,97,30,75.0,29.36,37.11,38.42,40.83,18.94,-3.23,5.93,28994578.44,1.63,5.88,-1.12,5.33,0.84,False,,False,True,True,True,Biotechnology: Pharmaceutical Preparations
-COLM,Columbia Sportswear Company,Consumer Discretionary,97,-2,60.0,26.73,78.03,4.05,23.0,36.48,-3.67,3.6,62912924.87,0.87,5.3,-4.37,3.02,1.01,False,,True,True,True,True,Apparel
-ACM,AECOM,Water,97,-2,70.0,23.37,83.07,5.62,30.8,23.84,-19.7,3.77,132597542.4,1.2,6.27,-1.47,4.51,1.33,False,,False,False,True,False,Military/Government/Technical
-AMPH,Amphastar Pharmaceuticals Inc.,Pharma,97,2,70.0,22.78,30.36,7.47,12.74,34.75,0.0,4.43,15058076.19,1.12,2.81,-2.06,2.09,1.04,True,,True,True,False,False,Biotechnology: Pharmaceutical Preparations
-STGW,Stagwell Inc.,Consumer Discretionary,97,6,65.0,22.45,11.42,11.09,14.77,31.57,-1.89,4.83,22824878.67,0.96,3.54,-6.85,2.83,0.81,False,,True,True,False,True,Advertising
-IDXX,IDEXX Laboratories Inc.,Water,97,0,70.0,22.36,709.23,4.88,23.14,27.4,-5.8,3.48,484018999.45,2.1,4.91,-3.39,2.49,0.94,False,,False,True,True,False,Biotechnology: In Vitro & In Vivo Diagnostic Substances
-CLX,Clorox Company (The),Consumer Staples,97,11,75.0,17.87,111.65,6.61,25.92,15.96,-8.75,3.64,369303192.01,0.82,5.92,-0.51,2.62,0.81,False,,False,True,True,True,Specialty Chemicals
-REGN,Regeneron Pharmaceuticals Inc.,Biotech,97,3,50.0,17.85,969.6,5.31,18.54,21.46,-2.27,3.5,944548568.29,1.14,4.02,-2.99,2.45,0.96,False,,False,True,True,False,Biotechnology: Pharmaceutical Preparations
-SBS,Companhia de saneamento Basico Do Estado De Sao Paulo - Sabesp,Water,97,44,70.0,17.13,5.41,20.49,19.93,14.51,-21.42,2.81,54589773.09,1.23,0.81,-2.52,7.03,0.82,False,,False,False,False,True,Water Supply
-ONC,BeOne Medicines Ltd.,Biotech,97,23,50.0,16.7,430.26,10.06,15.8,19.66,0.0,2.57,171321028.67,1.24,4.2,-0.81,4.42,0.71,False,,True,True,True,True,Biotechnology: Pharmaceutical Preparations
-G,Genpact Limited,Consumer Discretionary,97,16,60.0,16.69,45.24,9.01,16.09,19.76,-5.21,3.33,98008829.05,1.79,4.96,-0.18,3.19,1.09,False,,False,True,True,True,Professional Services
-LOW,Lowe's Companies Inc.,Consumer Discretionary,97,8,50.0,14.04,236.67,7.17,14.18,16.35,-16.21,2.85,821704016.58,1.3,4.9,-0.92,4.13,1.08,False,,False,False,True,False,RETAIL: Building Materials
-YUMC,Yum China Holdings Inc.,Consumer Discretionary,97,5,65.0,13.55,51.78,3.96,14.56,16.07,-9.0,2.53,116867744.38,2.54,4.98,-2.49,2.87,1.23,False,,False,True,True,True,Restaurants
-DRI,Darden Restaurants Inc.,Consumer Discretionary,97,11,55.0,12.3,244.26,8.2,10.79,14.93,0.0,2.75,228052686.75,1.18,4.39,-0.1,2.91,0.94,False,18 Dec,True,True,True,True,Restaurants
-CDNA,CareDx Inc.,Biotech,96,5,40.0,33.96,78.83,12.61,10.22,57.31,-10.9,5.99,85556635.59,1.0,1.66,-12.46,2.41,0.65,False,,True,True,False,True,Medical Specialities
-TBBB,BBB Foods Inc. Class A Common Shares,Consumer Staples,96,5,50.0,25.58,66.93,3.14,18.23,37.8,-4.41,3.29,88466417.33,1.26,3.62,-4.74,2.36,1.21,True,,True,True,False,True,Food Chains
-CRAI,CRA International Inc.,Consumer Discretionary,96,-1,60.0,23.23,231.12,4.92,17.81,32.85,0.0,3.5,28219835.41,0.8,5.61,-0.79,3.85,1.13,False,,True,True,True,True,Other Consumer Services
-GPK,Graphic Packaging Holding Company,Consumer Discretionary,96,19,65.0,19.62,12.02,18.31,36.44,8.58,-23.65,4.62,81091528.13,1.23,4.88,-1.31,3.71,0.71,False,,False,False,True,True,Containers/Packaging
-AXGN,Axogen Inc.,Medical Devices,96,-1,75.0,19.56,61.11,9.61,23.13,20.39,0.0,5.05,85008955.47,0.65,6.07,-0.15,2.17,0.71,False,,True,True,True,False,Biotechnology: Electromedical & Electrotherapeutic Apparatus
-LION,Lionsgate Studios Corp Common Shares,Consumer Discretionary,96,12,50.0,18.98,14.39,9.68,11.98,27.01,-12.26,4.04,40414471.78,0.9,3.89,-0.9,2.38,0.7,True,,False,True,False,True,Movies/Entertainment
-ATAT,Atour Lifestyle Holdings Limited,Consumer Discretionary,96,2,70.0,18.09,40.3,7.35,25.07,16.77,-3.23,3.67,44184157.98,2.02,4.64,-2.89,2.95,1.34,False,,False,True,True,True,Hotels/Resorts
-DLX,Deluxe Corporation,Consumer Discretionary,96,9,70.0,16.94,27.05,7.6,19.34,18.41,-12.08,4.49,13711493.66,1.29,2.99,-2.42,2.86,0.98,False,,False,True,False,True,Publishing
-CHKP,Check Point Software Technologies Ltd.,Cybersecurity,96,3,75.0,15.6,169.06,9.16,10.14,21.7,-14.82,3.74,208827190.16,1.21,4.47,-0.89,4.23,1.1,False,,False,True,True,True,Computer Software: Prepackaged Software
-EXLS,ExlService Holdings Inc.,Consumer Discretionary,96,17,55.0,12.46,44.63,6.98,8.54,17.2,-2.47,2.83,80801194.76,1.21,3.75,-2.49,3.79,0.78,False,,True,True,False,True,Business Services
-NBIX,Neurocrine Biosciences Inc.,Biotech,96,19,50.0,10.49,166.82,10.79,13.96,8.3,-10.07,3.69,328391357.94,6.79,3.03,-4.45,2.99,1.4,False,,False,True,False,True,Biotechnology: Biological Products (No Diagnostic Substances)
-GMAB,Genmab A/S ADS,Biotech,95,-3,55.0,40.15,57.89,14.41,2.48,74.58,0.0,3.55,212142770.93,0.79,6.06,-0.16,3.76,0.67,False,,True,True,True,True,Biotechnology: Pharmaceutical Preparations
-LIND,Lindblad Expeditions Holdings Inc.,Consumer Discretionary,95,47,45.0,34.27,40.56,34.04,8.51,52.71,0.0,5.72,55387579.95,15.12,3.02,-0.47,4.63,1.84,False,,True,True,False,True,Transportation Services
-ATEN,A10 Networks Inc.,Cybersecurity,95,-1,65.0,27.39,33.35,9.85,29.33,31.63,-12.11,5.89,37769091.13,1.24,3.6,-2.97,3.27,1.07,False,,False,True,False,True,Computer Communications Equipment
-WWW,Wolverine World Wide Inc.,Consumer Discretionary,95,-2,65.0,26.2,26.03,5.13,26.54,32.63,0.0,5.19,32070452.91,1.39,4.56,-3.41,2.07,1.37,False,,True,True,True,True,Shoe Manufacturing
-DCTH,Delcath Systems Inc.,Medical Devices,95,2,60.0,26.04,20.27,7.88,38.46,23.15,-6.89,5.99,17080772.03,1.4,3.49,-9.95,1.79,1.05,False,,True,True,False,False,Medical/Dental Instruments
-MAZE,Maze Therapeutics Inc.,Pharma,95,19,55.0,25.67,36.41,16.07,14.03,37.03,-29.76,6.77,23426900.59,0.76,2.72,-4.18,2.97,0.89,False,,False,False,False,True,Biotechnology: Biological Products (No Diagnostic Substances)
-TGTX,TG Therapeutics Inc.,Biotech,95,1,45.0,21.09,68.89,8.76,18.61,26.87,-1.77,6.07,151071611.7,0.97,2.88,-3.3,2.33,1.07,True,,True,True,False,True,Biotechnology: Pharmaceutical Preparations
-MIRM,Mirum Pharmaceuticals Inc.,Biotech,95,7,60.0,15.6,108.08,12.43,25.11,10.23,-15.94,4.86,65613956.52,1.63,4.26,-3.34,4.3,0.96,False,,False,False,True,True,Biotechnology: Pharmaceutical Preparations
-AMTM,Amentum Holdings Inc.,Consumer Discretionary,95,24,30.0,15.23,23.92,17.6,8.38,19.66,-36.26,4.74,60275118.58,2.25,2.83,-6.45,4.69,1.6,False,,False,False,False,True,Business Services
-DLTR,Dollar Tree Inc.,Consumer Staples,95,9,55.0,13.08,147.31,6.78,11.57,16.37,-4.75,4.23,380858899.96,1.49,3.17,-6.17,3.52,1.26,False,,True,True,False,False,Department/Specialty Retail Stores
-ZBH,Zimmer Biomet Holdings Inc.,Medical Devices,95,8,50.0,9.46,108.7,7.52,11.52,8.94,-1.57,3.52,278370403.11,1.05,3.33,-3.42,2.96,1.1,False,,False,True,False,False,Industrial Specialties
-MRNA,Moderna Inc.,Biotech,94,11,45.0,43.75,243.8,25.03,9.45,73.72,-9.37,7.79,2493247341.19,2.47,1.56,-13.18,3.14,0.69,False,,True,True,False,False,Biotechnology: Biological Products (No Diagnostic Substances)
+FOSL,Fossil Group Inc.,Consumer Discretionary,99,5,60.0,67.82,9.66,25.29,45.48,97.95,-3.11,8.09,14274714.43,2.26,3.67,-8.44,3.39,1.18,False,10 Mar,True,True,False,True,Consumer Specialties
+TLS,Telos Corporation,Cybersecurity,99,0,55.0,67.46,8.86,15.06,63.47,87.71,0.0,8.35,10836368.93,1.67,6.19,-2.26,3.2,1.21,False,15 Mar,True,True,True,True,EDP Services
+TGLS,Tecnoglass Holdings Inc.,Consumer Discretionary,99,0,65.0,39.75,55.43,9.63,43.94,47.59,-6.6,5.36,41171700.78,1.7,5.69,-7.23,5.05,2.19,False,25 Feb,False,True,True,True,Electronic Components
+DIS,Walt Disney Company (The),Communication Services,99,5,70.0,18.44,130.98,8.9,18.06,23.31,0.0,2.77,1465038192.12,1.69,5.82,-0.46,4.27,1.55,False,01 Feb,True,True,True,True,Services-Misc. Amusement & Recreation
+BRBR,BellRing Brands Inc.,Consumer Staples,98,-1,70.0,56.46,16.3,7.1,77.75,58.1,-51.05,7.06,65321474.56,0.76,7.06,-1.03,5.36,1.44,False,02 Feb,False,False,True,False,Packaged Foods
+APP,Applovin Corporation,Communication Services,98,11,65.0,50.44,427.82,14.41,87.23,37.24,-41.68,6.7,2329911227.32,1.02,4.58,-2.37,3.21,0.86,False,10 Feb,False,False,True,True,Computer Software: Programming Data Processing
+ACM,AECOM,Water,98,-1,70.0,26.53,85.09,5.37,34.34,29.15,-17.74,3.74,135630342.49,1.09,6.75,-0.52,2.4,1.28,False,08 Feb,False,False,True,False,Military/Government/Technical
+CRAI,CRA International Inc.,Consumer Discretionary,98,1,65.0,24.17,232.54,5.28,18.95,35.23,0.0,3.46,28327862.73,0.71,5.73,-0.5,3.96,1.12,False,25 Feb,True,True,True,True,Other Consumer Services
+TNL,Travel   Leisure Co. Common  Stock,Consumer Discretionary,98,2,70.0,22.28,85.72,6.02,19.6,30.76,0.0,2.97,66046412.74,1.21,6.39,-0.7,3.64,1.01,False,17 Feb,False,True,True,True,Hotels/Resorts
+ZIM,ZIM Integrated Shipping Services Ltd.,Consumer Discretionary,98,16,70.0,16.21,30.51,9.06,15.06,20.89,0.0,2.67,46931728.59,1.1,3.87,-0.08,4.12,1.39,False,08 Mar,True,True,False,True,Marine Transportation
+AEHL,Antelope Enterprise Holdings Limited Class A,Consumer Discretionary,97,14,40.0,88.21,11.12,64.25,52.12,122.4,-96.42,29.89,35621967.46,0.44,0.57,-56.51,5.72,1.1,False,,False,False,False,True,Telecommunications Equipment
+SG,Sweetgreen Inc.,Consumer Discretionary,97,0,45.0,61.28,13.38,9.67,20.87,106.8,0.0,6.89,63395533.55,1.21,3.47,-3.67,2.39,0.91,True,25 Feb,True,True,False,True,Restaurants
+IBTA,Ibotta Inc.,Consumer Discretionary,97,3,45.0,34.88,58.18,5.46,19.66,56.1,-7.69,6.16,33486430.51,0.93,2.97,-12.37,2.06,0.75,False,24 Feb,True,True,False,True,Advertising
+OSW,OneSpaWorld Holdings Limited Common Shares,Consumer Discretionary,97,1,65.0,27.12,32.81,6.66,8.79,47.83,0.0,3.5,27053304.3,0.87,5.54,-0.53,2.41,0.85,False,17 Feb,True,True,True,True,Hotels/Resorts
+STGW,Stagwell Inc.,Consumer Discretionary,97,6,65.0,25.58,11.95,11.37,14.14,39.6,0.0,4.95,22505147.04,1.17,4.24,-2.53,3.06,0.83,False,09 Mar,True,True,True,True,Advertising
+IDXX,IDEXX Laboratories Inc.,Water,97,1,65.0,24.8,709.84,3.32,28.78,30.21,-3.12,3.16,438434116.76,1.0,4.88,-3.31,2.74,0.95,False,01 Feb,False,True,True,False,Biotechnology: In Vitro & In Vivo Diagnostic Substances
+COLM,Columbia Sportswear Company,Consumer Discretionary,97,-1,55.0,23.98,77.94,2.86,15.85,37.74,-3.78,3.4,60618785.99,0.85,5.21,-4.49,3.2,0.95,False,02 Feb,True,True,True,True,Apparel
+AXGN,Axogen Inc.,Medical Devices,97,-1,75.0,22.15,62.54,6.61,26.68,25.38,0.0,5.03,84974570.86,0.93,6.67,-0.1,2.57,0.73,False,23 Feb,True,True,True,False,Biotechnology: Electromedical & Electrotherapeutic Apparatus
+FLYW,Flywire Corporation Voting,Consumer Discretionary,97,3,70.0,21.96,23.59,6.89,19.81,29.72,-0.63,4.64,62162749.93,2.19,4.18,-1.87,3.03,1.45,False,23 Feb,True,True,True,True,Business Services
+LION,Lionsgate Studios Corp Common Shares,Consumer Discretionary,97,12,50.0,20.97,14.37,6.29,15.42,30.99,-12.38,3.92,39970866.3,0.62,3.85,-1.78,2.87,0.68,False,04 Feb,False,True,False,True,Movies/Entertainment
+ATAT,Atour Lifestyle Holdings Limited,Consumer Discretionary,97,6,70.0,19.98,40.89,7.72,27.45,20.17,-1.81,3.51,45397545.08,1.22,5.07,-1.47,3.04,1.26,False,16 Mar,False,True,True,True,Hotels/Resorts
+LOW,Lowe's Companies Inc.,Consumer Discretionary,97,4,45.0,13.99,236.7,4.67,13.22,19.07,-16.2,2.78,811905466.21,0.75,4.89,-0.94,4.24,1.04,False,24 Feb,False,False,True,False,RETAIL: Building Materials
+ONT,Onterris Inc.,Consumer Discretionary,96,0,55.0,45.19,24.26,5.39,62.6,46.67,-16.97,6.57,12325238.79,0.82,5.03,-0.72,2.03,0.71,False,24 Feb,False,False,True,True,Professional Services
+ATEN,A10 Networks Inc.,Cybersecurity,96,-1,70.0,32.27,34.06,6.3,39.43,36.8,-10.24,5.74,38366107.13,0.88,4.03,-0.9,3.28,1.04,False,03 Feb,False,True,True,True,Computer Communications Equipment
+PTLO,Portillo's Inc.,Consumer Discretionary,96,8,55.0,30.7,6.24,6.48,28.13,41.5,-11.99,5.75,15260273.35,0.73,3.55,-13.67,3.0,0.76,False,23 Feb,False,True,False,True,Restaurants
+CRTO,Criteo S.A.,Consumer Discretionary,96,17,75.0,26.47,20.91,15.52,42.73,20.1,-10.18,6.76,18346299.1,1.97,4.35,-2.74,2.84,2.14,False,17 Feb,False,True,True,True,Advertising
+LIVN,LivaNova PLC,Medical Devices,96,1,50.0,16.91,95.77,3.97,21.27,19.47,0.0,3.61,75839555.93,0.94,3.94,-3.63,2.0,0.87,True,24 Feb,True,True,False,False,Biotechnology: Electromedical & Electrotherapeutic Apparatus
+CLX,Clorox Company (The),Consumer Staples,96,16,70.0,16.31,108.91,4.61,23.76,16.34,-10.99,3.62,365159007.29,0.73,4.96,-2.95,2.7,0.79,False,02 Feb,False,True,True,False,Specialty Chemicals
+WEN,Wendy's Company (The),Consumer Discretionary,96,9,60.0,15.45,9.19,7.61,27.46,11.12,0.0,4.1,56128861.03,0.9,5.6,-0.43,2.39,0.97,False,12 Feb,False,True,True,True,Restaurants
+AMTM,Amentum Holdings Inc.,Consumer Discretionary,96,32,25.0,14.91,23.98,16.13,9.65,19.96,-36.1,4.86,61758039.77,1.8,2.8,-6.22,4.57,1.68,False,02 Feb,False,False,False,True,Business Services
+G,Genpact Limited,Consumer Discretionary,96,18,55.0,14.49,44.81,6.74,13.1,19.54,-6.11,3.25,100436411.07,1.53,4.58,-1.58,3.44,1.14,False,04 Feb,False,True,True,True,Professional Services
+SBS,Companhia de saneamento Basico Do Estado De Sao Paulo - Sabesp,Water,96,44,70.0,13.65,5.27,13.82,19.4,11.31,-23.45,2.87,57373131.59,1.17,0.18,-5.05,7.08,0.85,False,15 Mar,False,False,False,True,Water Supply
+RSKD,Riskified Ltd. Class A,Consumer Discretionary,95,-2,70.0,41.33,10.42,3.17,21.59,68.34,-0.76,5.63,25573117.74,0.97,3.01,-6.38,2.56,1.0,False,03 Mar,True,True,False,True,Business Services
+LIND,Lindblad Expeditions Holdings Inc.,Consumer Discretionary,95,29,45.0,34.37,40.36,23.92,8.06,57.66,-0.49,5.41,66924588.95,5.86,3.01,-0.96,4.92,2.14,False,25 Feb,True,True,False,True,Transportation Services
+GKOS,Glaukos Corporation,Medical Devices,95,-3,70.0,29.26,265.37,6.32,11.69,50.18,0.0,4.72,348818499.94,0.63,5.73,-1.46,3.01,0.62,False,16 Feb,True,True,True,False,Medical/Dental Instruments
+CMCO,Columbus McKinnon Corporation,Infrastructure,95,14,60.0,28.47,21.34,14.36,43.16,24.16,-6.86,7.48,10502870.51,0.97,3.26,-3.61,2.99,0.86,False,09 Feb,False,True,False,True,Construction/Ag Equipment/Trucks
+WWW,Wolverine World Wide Inc.,Consumer Discretionary,95,-2,65.0,27.07,26.3,1.98,26.44,36.77,0.0,5.08,32539564.86,1.22,4.84,-2.41,2.09,1.25,False,25 Feb,True,True,True,True,Shoe Manufacturing
+HELE,Helen of Troy Limited,Consumer Discretionary,95,8,50.0,24.8,37.04,5.56,28.21,29.92,-3.04,4.11,20384828.49,0.6,3.63,-5.1,2.5,0.64,False,14 Jan,True,True,False,True,Home Furnishings
+EXPO,Exponent Inc.,Infrastructure,95,-3,50.0,18.92,90.92,1.28,13.28,29.91,-1.36,2.5,37232492.13,1.46,5.83,-1.62,2.88,0.88,False,04 Feb,True,True,True,True,Professional Services
+IPAR,Interparfums Inc.,Consumer Discretionary,95,-2,55.0,16.31,139.37,2.18,19.76,19.86,-2.3,3.2,36968264.55,0.97,4.2,-2.77,2.9,1.11,False,23 Feb,True,True,True,True,Package Goods/Cosmetics
+CSL,Carlisle Companies Incorporated,Infrastructure,95,3,40.0,15.08,411.94,5.36,9.82,23.42,-0.6,3.64,142067280.73,1.02,3.95,-1.06,2.6,0.86,False,02 Feb,False,True,False,False,Specialty Chemicals
+GEHC,GE HealthCare Technologies Inc.,Medical Devices,95,3,60.0,12.37,83.76,3.01,9.39,19.01,-4.8,2.6,310654437.51,0.99,4.44,-4.34,1.99,0.79,False,03 Feb,False,True,True,False,Medical Electronics
+DRI,Darden Restaurants Inc.,Consumer Discretionary,95,3,50.0,10.39,243.26,4.73,10.49,13.77,-0.41,2.73,225573705.74,0.76,4.28,-0.51,2.93,0.94,False,18 Dec,True,True,True,True,Restaurants
+LLYVA,Liberty Live Holdings Inc. Series A Liberty Live Group,Consumer Discretionary,95,12,60.0,10.02,110.24,6.26,9.56,13.21,0.0,2.93,17998973.49,0.97,3.73,-1.15,3.78,1.06,False,25 Feb,True,True,False,True,Services-Misc. Amusement & Recreation
+MGRC,McGrath RentCorp,Consumer Discretionary,95,20,35.0,9.81,126.56,5.89,7.0,14.68,-4.78,3.49,65662520.89,0.55,1.78,-5.98,3.23,0.69,False,24 Feb,False,True,False,True,Diversified Commercial Services
+ENOV,Enovis Corporation,Medical Devices,94,7,50.0,29.85,27.49,2.96,38.07,33.9,-12.51,5.4,44156826.88,0.76,3.55,-8.03,2.87,0.72,False,25 Feb,False,True,False,False,Industrial Specialties
+STN,Stantec Inc,Water,94,-5,50.0,17.58,87.4,0.84,20.87,22.03,-14.17,2.96,36941012.99,0.81,5.29,-0.81,2.25,1.22,False,24 Feb,False,True,True,False,Military/Government/Technical
+MBGL,Mobility Global Inc.,Consumer Discretionary,94,3,50.0,17.18,23.43,2.31,24.22,18.46,,3.61,105695730.56,0.74,4.78,-5.51,2.39,1.12,False,30 Mar,False,False,True,True,Business Services
+CHH,Choice Hotels International Inc.,Consumer Discretionary,94,4,60.0,16.87,123.9,2.77,11.46,26.63,-0.45,3.04,64642273.69,1.47,3.26,-1.27,2.28,0.96,True,18 Feb,True,True,False,True,Hotels/Resorts
+BBY,Best Buy Co. Inc.,Consumer Discretionary,94,24,70.0,16.4,103.59,6.79,8.3,26.68,-2.53,3.85,332074479.0,0.97,2.12,-3.03,2.49,1.27,True,02 Mar,True,True,False,True,Consumer Electronics/Video Chains
+LILAK,Liberty Latin America Ltd.,Communication Services,94,20,65.0,15.76,9.91,11.6,18.26,17.0,-3.79,5.44,18361814.08,0.55,2.7,-4.89,2.34,0.88,True,17 Feb,True,True,False,True,Cable & Other Pay Television Services
+YUMC,Yum China Holdings Inc.,Consumer Discretionary,94,2,60.0,10.91,51.42,1.22,12.32,14.57,-9.63,2.58,119453216.47,1.77,4.42,-3.16,2.83,1.27,False,04 Feb,False,True,True,True,Restaurants
+TKO,TKO Group Holdings Inc.,Communication Services,94,21,70.0,10.67,202.73,9.5,12.2,11.68,-8.79,3.61,239273493.99,1.06,2.96,-0.53,3.59,0.91,False,24 Feb,False,True,False,True,Services-Misc. Amusement & Recreation
+SIBN,SI-BONE Inc.,Medical Devices,93,-4,65.0,23.31,25.36,2.38,19.45,34.04,-0.94,5.46,23605655.71,0.74,3.6,-2.16,2.04,1.01,True,22 Feb,True,True,False,False,Medical/Dental Instruments
+BB,BlackBerry Limited,Cybersecurity,93,24,55.0,22.97,10.04,19.95,19.24,28.22,-21.62,6.25,108025690.97,0.88,2.16,-0.1,3.73,0.72,False,17 Dec,True,False,False,True,Computer Software: Prepackaged Software
+TBBB,BBB Foods Inc. Class A Common Shares,Consumer Staples,93,0,50.0,21.79,66.44,0.0,17.39,33.15,-5.11,3.29,88833589.8,0.89,3.35,-5.44,2.37,1.21,True,10 Mar,True,True,False,True,Food Chains
+RDWR,Radware Ltd.,Cybersecurity,93,-2,55.0,21.55,37.75,10.9,9.17,35.16,-0.26,5.24,14539489.5,1.07,3.25,-2.53,4.52,0.97,False,10 Feb,True,True,False,True,Business Services
+VSTS,Vestis Corporation,Consumer Discretionary,93,13,40.0,17.82,15.78,9.36,6.41,30.09,-4.36,4.39,17106254.57,2.62,2.33,-0.57,3.55,1.14,False,01 Dec,True,True,False,True,Consumer Specialties
+GPK,Graphic Packaging Holding Company,Consumer Discretionary,93,8,60.0,14.6,11.6,6.81,29.61,8.16,-26.31,4.63,80429335.08,1.01,3.92,-4.76,3.84,0.75,False,09 Feb,False,False,False,True,Containers/Packaging
+ITT,ITT Inc.,Infrastructure,93,5,65.0,14.28,228.6,5.96,15.16,17.9,0.0,3.96,241669301.19,1.74,2.92,-0.36,3.24,1.22,False,04 Feb,True,True,False,True,Fluid Controls

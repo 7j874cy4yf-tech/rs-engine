@@ -312,3 +312,10 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-11-30,LION,RS setup,14.39,96.0,Consumer Discretionary,True,1011110,Defensive Rotation
 2026-11-30,TGTX,RS setup,68.89,95.0,Biotech,True,1011110,Defensive Rotation
 2026-11-30,ECO,Weekly scan,83.38,64.0,Consumer Discretionary,True,10100-0,Defensive Rotation
+2026-12-01,SG,RS setup,13.38,97.0,Consumer Discretionary,True,0011110,Mixed
+2026-12-01,CHH,RS setup,123.9,94.0,Consumer Discretionary,True,0011110,Mixed
+2026-12-01,BBY,RS setup,103.59,94.0,Consumer Discretionary,True,0010110,Mixed
+2026-12-01,LILAK,RS setup,9.91,94.0,Communication Services,True,00101-0,Mixed
+2026-12-01,HURN,Weekly scan,176.52,58.0,Consumer Discretionary,True,0011000,Mixed
+2026-12-01,QLYS,Weekly scan,207.39,57.0,Cybersecurity,True,0111010,Mixed
+2026-12-01,MAIR,Weekly scan,24.09,55.0,Industrials,False,-1000-0,Mixed
