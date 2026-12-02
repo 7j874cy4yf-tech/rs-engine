@@ -1,4 +1,4 @@
-###Pre-market 01 Dec: earnings or RS 70+
-RETO
-###Pre-market 01 Dec: other gappers
-CBRS,VICR,DRUG,INFQ,ABTC,AEHR
+###Pre-market 02 Dec: earnings or RS 70+
+GTLB,GDHG,NWL
+###Pre-market 02 Dec: other gappers
+ARGX,TTEK
