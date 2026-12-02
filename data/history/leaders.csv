@@ -1319,3 +1319,63 @@ RDWR,Cybersecurity,93,21.55,37.75,2026-12-01,3.25,-2.53,4.52,5.24,False,False,Fa
 VSTS,Consumer Discretionary,93,17.82,15.78,2026-12-01,2.33,-0.57,3.55,4.39,False,False,True,True,True,Mixed,218.59
 GPK,Consumer Discretionary,93,14.6,11.6,2026-12-01,3.92,-4.76,3.84,4.63,False,False,False,False,True,Mixed,218.59
 ITT,Infrastructure,93,14.28,228.6,2026-12-01,2.92,-0.36,3.24,3.96,False,False,False,True,True,Mixed,218.59
+SLGL,Biotech,99,264.74,241.96,2026-12-02,7.82,-15.56,8.04,12.08,False,True,False,False,True,Defensive Rotation,219.62
+SMMT,Biotech,99,99.11,27.69,2026-12-02,5.76,-0.5,5.83,11.1,False,True,False,False,True,Defensive Rotation,219.62
+SG,Consumer Discretionary,99,67.91,14.39,2026-12-02,4.38,-0.69,3.19,7.21,False,True,False,True,True,Defensive Rotation,219.62
+FOSL,Consumer Discretionary,99,67.45,9.93,2026-12-02,3.97,-5.88,3.59,8.12,False,False,False,True,True,Defensive Rotation,219.62
+VRDN,Biotech,99,54.14,38.74,2026-12-02,7.22,-3.15,4.28,6.27,False,True,False,False,True,Defensive Rotation,219.62
+IRWD,Biotech,99,49.3,6.15,2026-12-02,6.58,-4.35,4.77,6.37,False,True,False,True,True,Defensive Rotation,219.62
+ROIV,Biotech,99,29.56,46.67,2026-12-02,5.73,-0.26,4.5,4.05,False,True,False,True,True,Defensive Rotation,219.62
+TLS,Cybersecurity,98,66.81,8.71,2026-12-02,5.88,-3.92,2.95,8.24,False,True,False,True,True,Defensive Rotation,219.62
+BRBR,Consumer Staples,98,50.79,16.19,2026-12-02,6.8,-2.82,3.31,7.17,False,True,False,False,False,Defensive Rotation,219.62
+XNCR,Biotech,98,46.39,42.88,2026-12-02,6.23,-0.16,3.88,5.91,False,True,False,True,True,Defensive Rotation,219.62
+REPL,Biotech,98,42.49,25.58,2026-12-02,6.57,-2.64,4.75,6.24,False,True,False,True,True,Defensive Rotation,219.62
+ATEN,Cybersecurity,98,36.47,34.31,2026-12-02,4.12,-0.44,2.55,5.71,False,True,False,False,True,Defensive Rotation,219.62
+IBTA,Consumer Discretionary,98,34.66,58.93,2026-12-02,3.17,-7.01,2.46,5.11,False,False,False,True,True,Defensive Rotation,219.62
+STN,Water,98,19.49,90.85,2026-12-02,6.28,-0.39,3.31,2.96,False,True,False,False,False,Defensive Rotation,219.62
+ZIM,Consumer Discretionary,98,15.61,30.97,2026-12-02,4.48,-0.1,4.77,2.58,False,True,False,True,True,Defensive Rotation,219.62
+AEHL,Consumer Discretionary,97,71.52,10.35,2026-12-02,0.32,-59.52,6.11,30.07,False,False,False,False,True,Defensive Rotation,219.62
+NTSK,Cybersecurity,97,63.91,28.32,2026-12-02,3.24,-3.34,3.64,8.27,False,False,True,True,True,Defensive Rotation,219.62
+ONT,Consumer Discretionary,97,40.44,24.47,2026-12-02,5.23,-0.63,2.14,6.55,False,True,False,False,True,Defensive Rotation,219.62
+ZS,Cybersecurity,97,34.52,264.94,2026-12-02,2.96,-0.24,4.72,6.46,False,False,True,True,True,Defensive Rotation,219.62
+BB,Cybersecurity,97,34.43,10.63,2026-12-02,2.99,-1.12,4.39,6.51,False,False,False,True,True,Defensive Rotation,219.62
+STOK,Biotech,97,29.46,38.1,2026-12-02,6.16,-2.51,5.77,6.05,False,True,False,False,True,Defensive Rotation,219.62
+CRAI,Consumer Discretionary,97,25.04,233.75,2026-12-02,5.76,-1.87,3.87,3.43,False,True,False,True,True,Defensive Rotation,219.62
+TBBB,Consumer Staples,97,25.04,67.78,2026-12-02,3.9,-3.53,2.28,2.94,True,False,False,True,True,Defensive Rotation,219.62
+CHA,Consumer Discretionary,97,23.02,12.79,2026-12-02,3.11,-2.37,3.98,6.3,False,False,False,True,True,Defensive Rotation,219.62
+ACM,Infrastructure,97,22.72,83.73,2026-12-02,6.18,-2.64,2.61,3.71,False,True,False,False,False,Defensive Rotation,219.62
+VSTS,Consumer Discretionary,97,22.19,16.32,2026-12-02,3.03,-2.1,4.44,4.4,False,False,False,True,True,Defensive Rotation,219.62
+WEN,Consumer Discretionary,97,19.45,9.44,2026-12-02,6.33,-0.84,3.1,4.22,False,True,False,False,True,Defensive Rotation,219.62
+MBGL,Consumer Discretionary,97,17.94,24.2,2026-12-02,5.48,-2.41,2.43,3.7,False,True,False,False,True,Defensive Rotation,219.62
+ONC,Biotech,97,17.56,436.34,2026-12-02,4.58,-0.58,4.92,2.51,False,True,False,True,True,Defensive Rotation,219.62
+KOD,Biotech,96,118.65,120.38,2026-12-02,3.65,-1.04,3.11,6.96,False,False,False,True,True,Defensive Rotation,219.62
+VCEL,Biotech,96,43.59,61.9,2026-12-02,6.76,-0.82,1.86,4.4,False,True,False,True,True,Defensive Rotation,219.62
+RSKD,Consumer Discretionary,96,38.7,10.66,2026-12-02,3.34,-4.22,2.43,5.61,True,False,False,True,True,Defensive Rotation,219.62
+LIND,Consumer Discretionary,96,35.69,40.36,2026-12-02,3.1,-0.96,5.45,4.88,False,False,False,True,True,Defensive Rotation,219.62
+GCT,Consumer Discretionary,96,28.4,69.68,2026-12-02,2.59,-0.46,3.03,6.81,False,False,False,True,True,Defensive Rotation,219.62
+FLYW,Consumer Discretionary,96,20.09,23.59,2026-12-02,4.14,-1.97,3.13,4.53,False,True,False,True,True,Defensive Rotation,219.62
+LION,Consumer Discretionary,96,19.91,14.25,2026-12-02,3.64,-2.6,2.96,3.83,False,False,False,False,True,Defensive Rotation,219.62
+CLX,Consumer Staples,96,16.87,110.16,2026-12-02,5.37,-1.84,2.76,3.51,False,True,False,False,False,Defensive Rotation,219.62
+G,Consumer Discretionary,96,15.35,45.46,2026-12-02,4.86,-1.69,3.98,3.16,False,True,False,False,True,Defensive Rotation,219.62
+SLS,Biotech,95,45.21,16.67,2026-12-02,2.58,-33.03,4.04,14.08,False,False,False,True,True,Defensive Rotation,219.62
+KYMR,Biotech,95,38.65,178.23,2026-12-02,5.04,-0.98,5.42,6.79,False,True,False,True,True,Defensive Rotation,219.62
+GMAB,Biotech,95,38.47,58.9,2026-12-02,6.25,-1.11,4.56,3.47,False,True,False,True,True,Defensive Rotation,219.62
+STGW,Consumer Discretionary,95,20.43,11.75,2026-12-02,3.85,-4.16,3.2,4.9,False,False,False,True,True,Defensive Rotation,219.62
+ATMU,Consumer Discretionary,95,15.86,56.23,2026-12-02,4.13,-1.63,2.63,3.94,False,True,False,False,True,Defensive Rotation,219.62
+NBIX,Biotech,95,11.58,172.99,2026-12-02,3.86,-1.12,3.99,3.58,False,False,False,False,True,Defensive Rotation,219.62
+HTHT,Consumer Discretionary,95,11.51,53.43,2026-12-02,4.41,-4.21,2.09,2.52,False,True,False,False,True,Defensive Rotation,219.62
+BEPC,Infrastructure,95,11.16,34.68,2026-12-02,4.56,-0.74,4.59,3.39,False,True,False,False,True,Defensive Rotation,219.62
+RPD,Cybersecurity,94,37.36,17.63,2026-12-02,2.65,-1.95,2.92,8.45,False,False,False,True,True,Defensive Rotation,219.62
+INSM,Biotech,94,36.26,170.6,2026-12-02,9.42,-0.41,7.25,4.31,False,True,False,False,True,Defensive Rotation,219.62
+TGLS,Consumer Discretionary,94,33.15,54.66,2026-12-02,5.27,-8.52,5.07,5.4,False,True,False,False,True,Defensive Rotation,219.62
+OSW,Consumer Discretionary,94,26.2,32.28,2026-12-02,4.91,-2.6,2.71,3.48,False,True,False,True,True,Defensive Rotation,219.62
+PRAX,Biotech,94,24.23,401.71,2026-12-02,5.37,-1.72,3.94,6.96,False,True,False,False,True,Defensive Rotation,219.62
+CYRX,Biotech,94,23.81,20.44,2026-12-02,2.28,-6.15,2.27,5.52,False,False,False,True,True,Defensive Rotation,219.62
+RDWR,Cybersecurity,94,23.64,37.75,2026-12-02,3.25,-2.53,3.93,5.08,False,False,False,True,True,Defensive Rotation,219.62
+FCN,Consumer Discretionary,94,23.28,210.85,2026-12-02,6.8,-1.35,2.17,2.72,False,True,False,False,True,Defensive Rotation,219.62
+ATAT,Consumer Discretionary,94,16.5,40.75,2026-12-02,4.96,-1.81,3.03,3.54,False,True,False,False,True,Defensive Rotation,219.62
+TNL,Consumer Discretionary,94,15.81,83.43,2026-12-02,5.08,-3.35,3.67,3.03,False,True,False,False,True,Defensive Rotation,219.62
+VKTX,Biotech,94,13.72,34.63,2026-12-02,3.14,-1.34,4.35,6.92,False,False,False,False,True,Defensive Rotation,219.62
+EL,Consumer Staples,94,13.44,117.72,2026-12-02,3.32,-0.73,4.22,3.96,False,False,False,False,True,Defensive Rotation,219.62
+LLYVA,Consumer Discretionary,94,9.66,111.16,2026-12-02,3.98,-0.83,3.94,2.92,False,False,False,True,True,Defensive Rotation,219.62
+MRNA,Biotech,93,39.72,252.67,2026-12-02,1.91,-10.02,3.5,7.88,False,False,False,True,True,Defensive Rotation,219.62

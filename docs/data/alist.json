@@ -1,15 +1,25 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "rows": [
   {
    "t": "TBBB",
    "src": "RS setups",
    "mkt": "SPY",
    "go": false,
-   "rs": 93,
-   "price": 66.44,
+   "rs": 97,
+   "price": 67.78,
    "pivot": 70.26,
-   "adr": 3.3
+   "adr": 2.9
+  },
+  {
+   "t": "RSKD",
+   "src": "RS setups",
+   "mkt": "SPY",
+   "go": false,
+   "rs": 96,
+   "price": 10.66,
+   "pivot": 11.13,
+   "adr": 5.6
   }
  ],
  "mkt_wmacd": {
@@ -18,7 +28,7 @@
  },
  "exposure": {
   "pct": 0,
-  "why": "0/2 index W-MACD green, 3/7 gauges risk-on, breadth 47%",
+  "why": "0/2 index W-MACD green, 3/7 gauges risk-on, breadth 48%",
   "note": "cash \u2014 no new longs"
  }
 }

@@ -319,3 +319,15 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-01,HURN,Weekly scan,176.52,58.0,Consumer Discretionary,True,0011000,Mixed
 2026-12-01,QLYS,Weekly scan,207.39,57.0,Cybersecurity,True,0111010,Mixed
 2026-12-01,MAIR,Weekly scan,24.09,55.0,Industrials,False,-1000-0,Mixed
+2026-12-02,RSKD,RS setup,10.66,96.0,Consumer Discretionary,True,10111-0,Defensive Rotation
+2026-12-02,AZTA,Weekly scan,49.17,96.0,Technology,False,1011100,Defensive Rotation
+2026-12-02,CBRL,Weekly scan,75.78,88.0,Leisure & Travel,True,1011110,Defensive Rotation
+2026-12-02,MAZE,Weekly scan,37.08,92.0,Pharma,False,0001100,Defensive Rotation
+2026-12-02,RCEL,Weekly scan,17.09,88.0,Medical Devices,False,0011100,Defensive Rotation
+2026-12-02,INSW,Weekly scan,106.1,75.0,Shipping,False,10000-0,Defensive Rotation
+2026-12-02,FRO,Weekly scan,48.84,70.0,Shipping,False,10000-0,Defensive Rotation
+2026-12-02,BSP,Weekly scan,42.91,64.0,Technology,False,-0-00-0,Defensive Rotation
+2026-12-02,RBRK,Weekly scan,102.01,53.0,Cybersecurity,True,1001010,Defensive Rotation
+2026-12-02,TNK,Weekly scan,89.43,47.0,Consumer Discretionary,True,10000-0,Defensive Rotation
+2026-12-02,NUE,Weekly scan,258.73,46.0,Infrastructure,True,1010010,Defensive Rotation
+2026-12-02,EOLS,Weekly scan,7.28,33.0,Pharma,False,0000010,Defensive Rotation
