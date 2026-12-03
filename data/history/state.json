@@ -1,34 +1,30 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "regime": "Defensive Rotation",
  "setups": [
-  "RSKD",
-  "TBBB"
+  "TBBB",
+  "TSN"
  ],
  "turners": [
-  "PPA",
-  "UFO",
-  "IYT",
-  "IDGT",
-  "GDX"
+  "QTUM",
+  "LYTE",
+  "XTN",
+  "IGV",
+  "SHLD"
  ],
  "prev": {
-  "date": "2026-12-01",
-  "regime": "Mixed",
+  "date": "2026-12-02",
+  "regime": "Defensive Rotation",
   "setups": [
-   "BBY",
-   "CHH",
-   "LILAK",
-   "LIVN",
-   "SG",
-   "SIBN",
+   "RSKD",
    "TBBB"
   ],
   "turners": [
-   "IYT",
-   "XLI",
+   "PPA",
    "UFO",
-   "XPH"
+   "IYT",
+   "IDGT",
+   "GDX"
   ]
  }
 }

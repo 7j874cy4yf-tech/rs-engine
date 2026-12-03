@@ -331,3 +331,17 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-02,TNK,Weekly scan,89.43,47.0,Consumer Discretionary,True,10000-0,Defensive Rotation
 2026-12-02,NUE,Weekly scan,258.73,46.0,Infrastructure,True,1010010,Defensive Rotation
 2026-12-02,EOLS,Weekly scan,7.28,33.0,Pharma,False,0000010,Defensive Rotation
+2026-12-03,TSN,RS setup,62.68,94.0,Consumer Staples,True,0011100,Defensive Rotation
+2026-12-03,TGLS,Weekly scan,56.09,94.0,Consumer Discretionary,True,00111-0,Defensive Rotation
+2026-12-03,APPN,Weekly scan,56.31,89.0,Software & Cloud,False,1011110,Defensive Rotation
+2026-12-03,BOX,Weekly scan,48.01,96.0,Software & Cloud,False,0011110,Defensive Rotation
+2026-12-03,CROX,Weekly scan,164.61,93.0,Consumer Discretionary,True,1011110,Defensive Rotation
+2026-12-03,LION,Weekly scan,14.03,93.0,Consumer Discretionary,True,1011110,Defensive Rotation
+2026-12-03,GKOS,Weekly scan,263.79,92.0,Medical Devices,False,1010110,Defensive Rotation
+2026-12-03,ANF,Weekly scan,178.06,86.0,Retail,False,1111110,Defensive Rotation
+2026-12-03,SPHR,Weekly scan,135.97,73.0,Leisure & Travel,True,0001010,Defensive Rotation
+2026-12-03,DHT,Weekly scan,21.95,71.0,Consumer Discretionary,True,11110-0,Defensive Rotation
+2026-12-03,EAT,Weekly scan,213.7,62.0,Consumer Discretionary,True,1100010,Defensive Rotation
+2026-12-03,TIGR,Weekly scan,4.44,50.0,Financials,False,0000000,Defensive Rotation
+2026-12-03,MBC,Weekly scan,6.8,41.0,Consumer Discretionary,True,0000010,Defensive Rotation
+2026-12-03,ZBRA,Weekly scan,328.89,49.0,Technology,False,1000010,Defensive Rotation
