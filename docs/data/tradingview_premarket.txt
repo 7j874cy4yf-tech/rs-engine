@@ -1,4 +1,4 @@
-###Pre-market 03 Dec: earnings or RS 70+
-ARQQ,GDHG,NTSK,QNT,LSCC,KRSA,NET
-###Pre-market 03 Dec: other gappers
-SILC,RMBS,WEST,FFIV,IONQ,QBTS
+###Pre-market 04 Dec: earnings or RS 70+
+CHPT,PD,S,SWBI,TTD,DOCU,BNAI
+###Pre-market 04 Dec: other gappers
+ALVO
