@@ -345,3 +345,15 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-03,TIGR,Weekly scan,4.44,50.0,Financials,False,0000000,Defensive Rotation
 2026-12-03,MBC,Weekly scan,6.8,41.0,Consumer Discretionary,True,0000010,Defensive Rotation
 2026-12-03,ZBRA,Weekly scan,328.89,49.0,Technology,False,1000010,Defensive Rotation
+2026-12-04,PAYC,Weekly scan,256.66,74.0,Software & Cloud,True,1010010,Defensive Rotation
+2026-12-04,MAGN,Weekly scan,13.65,75.0,Materials,False,1011010,Defensive Rotation
+2026-12-04,TEN,Weekly scan,46.85,75.0,Consumer Discretionary,False,10010-0,Defensive Rotation
+2026-12-04,CTRI,Weekly scan,21.84,65.0,Infrastructure,True,1000010,Defensive Rotation
+2026-12-04,WBI,Weekly scan,28.27,60.0,Midstream,False,1000010,Defensive Rotation
+2026-12-04,KLAR,Weekly scan,14.22,65.0,Financials,False,00010-0,Defensive Rotation
+2026-12-04,ASC,Weekly scan,18.18,63.0,Consumer Discretionary,False,10100-0,Defensive Rotation
+2026-12-04,DPC,Weekly scan,34.85,55.0,Infrastructure,True,---00-0,Defensive Rotation
+2026-12-04,GPN,Weekly scan,94.57,58.0,Financials,False,0010000,Defensive Rotation
+2026-12-04,DKS,Weekly scan,142.54,55.0,Retail,False,0000010,Defensive Rotation
+2026-12-04,BBNX,Weekly scan,16.57,51.0,Medical Devices,False,0000010,Defensive Rotation
+2026-12-04,WK,Weekly scan,69.19,28.0,Software & Cloud,True,1001000,Defensive Rotation

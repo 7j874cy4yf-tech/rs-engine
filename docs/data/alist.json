@@ -1,17 +1,6 @@
 {
- "date": "2026-12-03",
- "rows": [
-  {
-   "t": "TBBB",
-   "src": "RS setups",
-   "mkt": "SPY",
-   "go": false,
-   "rs": 94,
-   "price": 67.51,
-   "pivot": 70.26,
-   "adr": 2.9
-  }
- ],
+ "date": "2026-12-04",
+ "rows": [],
  "mkt_wmacd": {
   "QQQ": false,
   "SPY": false
