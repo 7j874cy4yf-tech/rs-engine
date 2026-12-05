@@ -562,6 +562,7 @@ def run(demo: bool, notify: bool):
 
     b_close = close[BENCH]
     b_atr = atr(high[[BENCH]], low[[BENCH]], close[[BENCH]])[BENCH]
+    spx = close["SPY"] if "SPY" in close else b_close   # S&P 500 for the RS New High flags (script uses SPX)
 
     E = [s for s in etfs.symbol if s in close]
     S = [s for s in stocks if s in close]
@@ -588,6 +589,16 @@ def run(demo: bool, notify: bool):
         df["rs_chg_3d"] = df.rs_rating - rating.iloc[-4]
         rl = c.div(b_close, axis=0)
         df["rs_line_hi"] = rl.iloc[-1] >= rl.tail(63).max() * 0.995                # RS line at a 3-month high
+        # RS New High / RS New High Before Price (Fred6724 "RS Rating" TradingView script):
+        # RS line = close ÷ S&P 500. New high = RS line at its highest of the last 250 days
+        # (52 weeks on weekly). Before price = that, while price's high is NOT at its own high.
+        for tf, n in (("d", 250), ("w", 52)):
+            cc, hh, bb = (c, h, spx) if tf == "d" else (
+                c.resample("W-FRI").last(), h.resample("W-FRI").max(), spx.resample("W-FRI").last())
+            rsl = cc.div(bb, axis=0)
+            nh = (rsl.iloc[-1] >= rsl.tail(n).max() * (1 - 1e-9)) & rsl.iloc[-1].notna()
+            df[f"rsnh_{tf}"] = nh
+            df[f"rsnhbp_{tf}"] = nh & (hh.iloc[-1] < hh.tail(n).max())
         df["above_20"] = c.iloc[-1] > c.rolling(20).mean().iloc[-1]
         df["rs_score"] = W3M * (df.chg_3m - bret(63)) + W1M * (df.chg_1m - bret(21)) + W1W * (df.chg_1w - bret(5))
         df["rs_win_1m"] = (excess.tail(20) > 0).sum() / 20 * 100
@@ -1033,7 +1044,10 @@ def run(demo: bool, notify: bool):
                 "vol_dryup": rnd(r.vol_dryup, 2), "earnings": r.earnings, "er_days": rnd(r.er_days, 0),
                 "er_soon": bool(r.er_soon), "broad": bool(r.broad), "cs": r.cs, "cs_n": int(r.cs_n),
                 "funds": rnd(r.funds, 0), "funds_chg": rnd(r.funds_chg),
-                "price": rnd(r.price, 2), "spark_px": clean_list(r.spark_px)}
+                "price": rnd(r.price, 2), "spark_px": clean_list(r.spark_px),
+                "rsnh_d": bool(r.rsnh_d), "rsnhbp_d": bool(r.rsnhbp_d),
+                "rsnh_w": bool(r.rsnh_w), "rsnhbp_w": bool(r.rsnhbp_w),
+                "rsnh": int(r.rsnhbp_d) * 2 + int(r.rsnh_d) + int(r.rsnhbp_w) * 2 + int(r.rsnh_w)}
 
     def turn_rec(t):
         r = stk.loc[t]
@@ -1133,10 +1147,11 @@ def run(demo: bool, notify: bool):
     cols_s = ["name", "theme", "rs_rating", "rs_chg_1w", "rs_win_1m", "rs_score", "price", "chg_1w", "chg_1m",
               "chg_3m", "off_high", "adr", "dollar_vol", "rvol", "atr_ext", "pivot_dist", "tightness", "vol_dryup",
               "setup", "earnings", "trend_template", "near_high",
-              "extended", "new", "industry"]
+              "extended", "new", "rsnh_d", "rsnhbp_d", "rsnh_w", "rsnhbp_w", "industry"]
     leaders[cols_s].round(2).rename_axis("ticker").to_csv(DATA_OUT / "leaders.csv")
     allc = ["name", "theme", "rs_rating", "rs_chg_1w", "rs_win_1m", "rs_score", "price", "chg_1w", "chg_1m",
-            "chg_3m", "off_high", "adr", "dollar_vol", "atr_ext", "trend_template", "above_50", "cs", "funds", "funds_chg"]
+            "chg_3m", "off_high", "adr", "dollar_vol", "atr_ext", "trend_template", "above_50", "cs", "funds", "funds_chg",
+            "rsnh_d", "rsnhbp_d", "rsnh_w", "rsnhbp_w"]
     out_all = stk[allc].copy()
     out_all["etfs"] = stk.etfs.apply(lambda l: " ".join(l))
     out_all.sort_values("rs_rating", ascending=False).round(2).rename_axis("ticker").to_csv(DATA_OUT / "stocks.csv")
