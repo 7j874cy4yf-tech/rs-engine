@@ -356,6 +356,8 @@ td.funds{font-family:"DM Mono",monospace;font-size:11px;white-space:nowrap}td.fu
       <label><input type="checkbox" id="f-setup"> Setups only</label>
       <label title="RS 70+, ADR 4%+, base ≤ 3.5 ADRs — the profile of past 100%+ winners"><input type="checkbox" id="f-runner"> Runners only</label>
       <label><input type="checkbox" id="f-er"> Hide earnings ≤ 7d</label>
+      <label title="RS line at a new 250-day (daily) or 52-week (weekly) high"><input type="checkbox" id="f-rsnh"> RS new high (D or W)</label>
+      <label title="RS line at a new high while price is still below its own high: quiet accumulation"><input type="checkbox" id="f-rsbp"> RS new high before price</label>
       <label title="Minimum share price (also applies to Early turners)">Price ≥ <select id="f-px"><option value="0">any</option><option value="10">$10</option><option value="20">$20</option><option value="50">$50</option></select></label>
       <label title="Minimum average daily dollar volume, 20 days (also applies to Early turners)">$Vol ≥ <select id="f-dv"><option value="0">any</option><option value="20">$20M</option><option value="50">$50M</option><option value="100">$100M</option></select></label>
       <span class="count" id="count"></span>
@@ -389,6 +391,7 @@ td.funds{font-family:"DM Mono",monospace;font-size:11px;white-space:nowrap}td.fu
         <div><b>ER</b> — next earnings date. Red when within 7 days (no new entries).</div>
         <div><b>SETUP</b> — near pivot (≤ 6%), tight (≤ 2.5 ADR), 0–4 ATR above the 50-DMA. A screen for buyable shape, not a buy signal.</div>
         <div><b>TT</b> trend template · <b>NH</b> within 15% of high · <b>NEW</b> joined the list this week.</div>
+        <div><b>RS NH</b> RS line (vs S&amp;P 500) at a new high — daily 250-day or weekly 52-week. <b>RS NHBP</b> = RS new high <i>before price</i>: price still below its own high, a sign of quiet accumulation. In each column <b>D</b> = daily, <b>W</b> = weekly; lit = yes. Both D and W lit = strongest sponsorship.</div>
         <div><b>CANSLIM</b> — the 7 letters light up when the stock passes: <b>C</b> latest quarter EPS ≥ +25% YoY · <b>A</b> 3-yr EPS growth ≥ 25%/yr · <b>N</b> within 15% of the high · <b>S</b> up-day volume ≥ 1.2× down-day volume (50d) · <b>L</b> RS ≥ 80 · <b>I</b> more funds than last quarter · <b>M</b> most risk gauges risk-on. A faint letter = no data. Context, not a filter: price and RS lead, fundamentals explain.</div>
         <div><b>Funds</b> — number of institutions holding it (SEC 13F, latest filed quarter) and the change vs the quarter before. Rising sponsorship = the "I". Open the chart for the 8-quarter trend.</div>
       </div></details>
@@ -1068,6 +1071,9 @@ function render(){
   let activeTheme = null;
   $("#themechips").innerHTML = `<button class="on" data-t="">All<b>${D.leaders.length}</b></button>` +
     D.themes.filter(t=>t.top).map(t=>`<button data-t="${esc(t.theme)}"><span class="sdot" style="background:${STYLE_HEX[t.style]}"></span>${esc(t.theme)}<b>${counts[t.theme]||0}</b></button>`).join("");
+  const tfCell = (d, w, cls, what) => { const c = (tf, on) => `<span class="flag" style="${on?`color:#0b0b0a;background:${cls};border:1px solid ${cls};font-weight:600`:'color:#4a453e;background:transparent;border:1px solid #2a2722'}" title="${tf==='D'?'Daily (250-day)':'Weekly (52-week)'}: ${on?'':'no '}${what}">${tf}</span>`;
+    return `<td class="l" style="white-space:nowrap">${c('D', d)}${c('W', w)}</td>`; };
+  D.leaders.forEach(l => { l.nh_s = (l.rsnh_d?2:0) + (l.rsnh_w?1:0) + (l.rsnh_d&&l.rsnh_w?1:0); l.bp_s = (l.rsnhbp_d?2:0) + (l.rsnhbp_w?1:0) + (l.rsnhbp_d&&l.rsnhbp_w?1:0); });
   const lcols = [
     {h:"Ticker", k:"symbol", l:1, f:x=>symTd(x, x.exchange)},
     {h:"Name", k:"name", l:1, f:x=>`<td class="nm l" title="${esc(x.industry)}">${esc(x.name)}${x.new?'<span class="flag new">NEW</span>':''}</td>`},
@@ -1081,6 +1087,8 @@ function render(){
     {h:"1M", k:"chg_1m", f:x=>pctCell(x.chg_1m, 20)},
     {h:"3M", k:"chg_3m", f:x=>pctCell(x.chg_3m, 50)},
     {h:"Off High", k:"off_high", f:x=>offTd(x.off_high)},
+    {h:"RS NH", k:"nh_s", l:1, tip:"RS line (close ÷ S&P 500) at a new high\nD = daily, 250-day high · W = weekly, 52-week high\nLit = yes · dim = no", f:x=>tfCell(x.rsnh_d, x.rsnh_w, '#79d5f2', 'RS new high')},
+    {h:"RS NHBP", k:"bp_s", l:1, tip:"RS new high BEFORE price: RS line at a new high while price is still below its own high (quiet accumulation)\nD = daily, 250-day · W = weekly, 52-week\nLit = yes · dim = no", f:x=>tfCell(x.rsnhbp_d, x.rsnhbp_w, '#7c9cff', 'RS new high before price')},
     {h:"ADR%", k:"adr", f:x=>`<td style="color:${x.adr>=3?'#ede6d8':'#6b645a'}">${fmt(x.adr,1,false)}</td>`},
     {h:"$Vol M", k:"dollar_vol", f:x=>`<td>${x.dollar_vol>=1000?(x.dollar_vol/1000).toFixed(1)+'B':x.dollar_vol?.toFixed(0)}</td>`},
     {h:"ATR ext", k:"atr_ext", tip:"ATRs above the 50-DMA (Jeff: avoid > 4)", f:x=>`<td class="${x.atr_ext>4?'dn':''}">${fmt(x.atr_ext,1,false)}</td>`},
@@ -1099,12 +1107,13 @@ function render(){
       (!activeTheme || l.theme===activeTheme) && (!q || l.symbol.includes(q) || (l.name||"").toUpperCase().includes(q)) &&
       (!$("#f-tt").checked || l.trend_template) && (!$("#f-nh").checked || l.near_high) &&
       (!$("#f-ext").checked || !l.extended) && (!$("#f-new").checked || l.new) &&
-      (!$("#f-setup").checked || l.setup) && (!$("#f-runner").checked || l.runner) && (!$("#f-er").checked || !l.er_soon) && liqOK(l));
+      (!$("#f-setup").checked || l.setup) && (!$("#f-runner").checked || l.runner) && (!$("#f-er").checked || !l.er_soon) &&
+      (!$("#f-rsnh").checked || l.rsnh_d || l.rsnh_w) && (!$("#f-rsbp").checked || l.rsnhbp_d || l.rsnhbp_w) && liqOK(l));
     $("#count").textContent = `${rows.length} of ${D.leaders.length}`;
     table($("#leader-tbl"), lcols, rows, {sort:"rs_rating"});
   };
   $("#themechips").querySelectorAll("button").forEach(b=>b.onclick=()=>{activeTheme=b.dataset.t||null; $("#themechips").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b)); drawLeaders();});
-  ["#q","#f-tt","#f-nh","#f-ext","#f-new","#f-setup","#f-runner","#f-er"].forEach(s=>$(s).addEventListener("input", drawLeaders));
+  ["#q","#f-tt","#f-nh","#f-ext","#f-new","#f-setup","#f-runner","#f-er","#f-rsnh","#f-rsbp"].forEach(s=>$(s).addEventListener("input", drawLeaders));
   ["#f-px","#f-dv"].forEach(s=>{ const el=$(s); try { el.value = localStorage.getItem("rs_"+s.slice(1)) || "0"; } catch(e) {}
     el.addEventListener("change", ()=>{ try { localStorage.setItem("rs_"+s.slice(1), el.value); } catch(e) {} drawLeaders(); drawTurners(); }); });
   drawLeaders();
