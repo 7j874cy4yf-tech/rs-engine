@@ -517,3 +517,21 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-15,INFQ,Weekly scan,9.1,62.0,Quantum,False,--00010,Mixed
 2026-12-15,RUN,Weekly scan,7.02,55.0,Solar,False,1000000,Mixed
 2026-12-15,CLOV,Weekly scan,3.74,34.0,Health Services,False,1000010,Mixed
+2026-12-16,CDNA,RS setup,87.45,98.0,Biotech,True,1010110,Mixed
+2026-12-16,PANW,RS setup,455.27,94.0,Cybersecurity,True,0010110,Mixed
+2026-12-16,OSPN,Weekly scan,24.72,96.0,Cybersecurity,True,0011110,Mixed
+2026-12-16,MBX,Weekly scan,83.49,94.0,Pharma,True,0011110,Mixed
+2026-12-16,SNPS,Weekly scan,451.12,88.0,Software & Cloud,True,0000110,Mixed
+2026-12-16,CVLT,Weekly scan,173.18,93.0,Cybersecurity,True,1011110,Mixed
+2026-12-16,AMC,Weekly scan,3.49,90.0,Leisure & Travel,True,1010110,Mixed
+2026-12-16,MOD,Weekly scan,253.09,95.0,Homebuilders,False,1001110,Mixed
+2026-12-16,SWBI,Weekly scan,16.49,94.0,Aerospace & Defense,False,1011110,Mixed
+2026-12-16,FROG,Weekly scan,111.47,83.0,Cybersecurity,True,10101-0,Mixed
+2026-12-16,NTAP,Weekly scan,177.62,69.0,Cybersecurity,True,1000010,Mixed
+2026-12-16,SMHI,Weekly scan,9.26,82.0,Consumer Discretionary,False,00111-0,Mixed
+2026-12-16,HLIT,Weekly scan,10.5,71.0,AI Infrastructure,False,1000010,Mixed
+2026-12-16,KEYS,Weekly scan,314.82,79.0,Technology,False,1000010,Mixed
+2026-12-16,GTE,Weekly scan,9.77,76.0,Oil & Gas E&P,False,1000000,Mixed
+2026-12-16,KRMN,Weekly scan,34.31,76.0,Aerospace & Defense,False,1000010,Mixed
+2026-12-16,CEVA,Weekly scan,25.78,67.0,Semiconductors,False,0000010,Mixed
+2026-12-16,EXK,Weekly scan,7.79,66.0,Gold & Silver,False,1000010,Mixed
