@@ -535,3 +535,19 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-16,KRMN,Weekly scan,34.31,76.0,Aerospace & Defense,False,1000010,Mixed
 2026-12-16,CEVA,Weekly scan,25.78,67.0,Semiconductors,False,0000010,Mixed
 2026-12-16,EXK,Weekly scan,7.79,66.0,Gold & Silver,False,1000010,Mixed
+2026-12-17,NTSK,RS setup,36.04,98.0,Cybersecurity,True,0011111,Mixed
+2026-12-17,BIIB,RS setup,296.52,96.0,Biotech,True,0011111,Mixed
+2026-12-17,UI,RS setup,786.14,96.0,AI Infrastructure,True,1001101,Mixed
+2026-12-17,VAC,Weekly scan,124.05,88.0,REITs,True,1010111,Mixed
+2026-12-17,RSKD,Weekly scan,10.36,94.0,Consumer Discretionary,False,10111-1,Mixed
+2026-12-17,ATEX,Weekly scan,109.22,90.0,Communication Services,False,0010111,Mixed
+2026-12-17,ARQQ,Weekly scan,16.87,73.0,Cybersecurity,True,-0000-1,Mixed
+2026-12-17,EFOR,Weekly scan,36.38,79.0,Software & Cloud,True,0000011,Mixed
+2026-12-17,CHYM,Weekly scan,34.21,82.0,Financials,False,1011111,Mixed
+2026-12-17,GRDN,Weekly scan,51.77,80.0,Health Services,False,1010111,Mixed
+2026-12-17,NSIT,Weekly scan,166.21,79.0,Consumer Discretionary,False,1011011,Mixed
+2026-12-17,AMG,Weekly scan,385.46,66.0,Capital Markets,False,1011011,Mixed
+2026-12-17,ANGX,Weekly scan,4.51,61.0,Consumer Discretionary,False,0000011,Mixed
+2026-12-17,CXW,Weekly scan,32.04,47.0,Real Estate,True,1010011,Mixed
+2026-12-17,ASTH,Weekly scan,30.2,52.0,Health Services,False,0000011,Mixed
+2026-12-17,MATX,Weekly scan,194.88,16.0,Transports,False,1000011,Mixed
