@@ -551,3 +551,16 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-17,CXW,Weekly scan,32.04,47.0,Real Estate,True,1010011,Mixed
 2026-12-17,ASTH,Weekly scan,30.2,52.0,Health Services,False,0000011,Mixed
 2026-12-17,MATX,Weekly scan,194.88,16.0,Transports,False,1000011,Mixed
+2026-12-18,ARDT,RS setup,17.83,98.0,Health Services,True,0011110,Mixed
+2026-12-18,TENB,RS setup,57.18,97.0,Cybersecurity,True,1011110,Mixed
+2026-12-18,PAYS,RS setup,14.94,95.0,Software & Cloud,True,1010110,Mixed
+2026-12-18,SAIL,RS setup,27.39,95.0,Cybersecurity,True,1010110,Mixed
+2026-12-18,SN,Weekly scan,253.02,97.0,Homebuilders,False,10111-0,Mixed
+2026-12-18,WD,Weekly scan,47.52,96.0,Banks,False,0001110,Mixed
+2026-12-18,CHA,Weekly scan,13.84,95.0,Consumer Discretionary,False,0011110,Mixed
+2026-12-18,ALLT,Weekly scan,9.41,91.0,Communication Services,False,00001-0,Mixed
+2026-12-18,EVER,Weekly scan,28.54,78.0,Technology,False,0011010,Mixed
+2026-12-18,NAT,Weekly scan,6.8,68.0,Consumer Discretionary,False,10000-0,Mixed
+2026-12-18,LPG,Weekly scan,49.02,58.0,Consumer Discretionary,False,10100-0,Mixed
+2026-12-18,RIVN,Weekly scan,12.57,48.0,Industrials,False,0000010,Mixed
+2026-12-18,FIGR,Weekly scan,26.55,44.0,Financials,False,0000000,Mixed
