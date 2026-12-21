@@ -564,3 +564,10 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-18,LPG,Weekly scan,49.02,58.0,Consumer Discretionary,False,10100-0,Mixed
 2026-12-18,RIVN,Weekly scan,12.57,48.0,Industrials,False,0000010,Mixed
 2026-12-18,FIGR,Weekly scan,26.55,44.0,Financials,False,0000000,Mixed
+2026-12-21,PSQL,Weekly scan,6.39,79.0,Software & Cloud,True,--010-0,Mixed
+2026-12-21,MMYT,Weekly scan,56.18,84.0,Airlines,False,10011-0,Mixed
+2026-12-21,LINC,Weekly scan,26.61,80.0,Real Estate,False,0000110,Mixed
+2026-12-21,SPCX,Weekly scan,151.77,67.0,Space,False,-000010,Mixed
+2026-12-21,BYND,Weekly scan,7.52,62.0,Consumer Staples,False,00000-0,Mixed
+2026-12-21,WLY,Weekly scan,46.18,60.0,Consumer Discretionary,False,0000010,Mixed
+2026-12-21,IMAX,Weekly scan,49.94,54.0,Consumer Discretionary,False,1010010,Mixed
